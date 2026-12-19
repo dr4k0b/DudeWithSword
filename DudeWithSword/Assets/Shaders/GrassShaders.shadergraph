@@ -1829,8 +1829,8 @@
     "m_ObjectId": "2b6fb96b238141e4804b17eb4cc662ef",
     "m_Title": "HightBlend",
     "m_Position": {
-        "x": -1645.999755859375,
-        "y": 1114.9998779296875
+        "x": -1645.9998779296875,
+        "y": 1115.0
     }
 }
 
@@ -2967,7 +2967,7 @@
     "m_ObjectId": "6453c9bec5bf49d3be802381d8a4c577",
     "m_Title": "DepthColor",
     "m_Position": {
-        "x": -1815.999755859375,
+        "x": -1815.9998779296875,
         "y": -225.00003051757813
     }
 }
@@ -4863,15 +4863,15 @@
     "m_Group": {
         "m_Id": ""
     },
-    "m_Name": "Custom_Shadows (Custom Function)",
+    "m_Name": "MainLight (Custom Function)",
     "m_DrawState": {
-        "m_Expanded": true,
+        "m_Expanded": false,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1520.0001220703125,
-            "y": 681.0000610351563,
-            "width": 225.0,
-            "height": 349.99993896484377
+            "x": -1520.0,
+            "y": 681.0,
+            "width": 256.0,
+            "height": 277.0
         }
     },
     "m_Slots": [
@@ -4903,8 +4903,8 @@
         "m_SerializableColors": []
     },
     "m_SourceType": 0,
-    "m_FunctionName": "Custom_Shadows",
-    "m_FunctionSource": "1cb5c36e1f5133c42842fd4754da857f",
+    "m_FunctionName": "MainLight",
+    "m_FunctionSource": "4b50722041d203a4bafe36e0b4f90214",
     "m_FunctionSourceUsePragmas": true,
     "m_FunctionBody": "Enter function body here..."
 }
@@ -5016,8 +5016,8 @@
     "m_ObjectId": "ca4ad49563c84e3fba4134f9e42f505a",
     "m_Title": "TerrainColor",
     "m_Position": {
-        "x": -2439.999755859375,
-        "y": 241.99993896484376
+        "x": -2440.0,
+        "y": 241.9999542236328
     }
 }
 
